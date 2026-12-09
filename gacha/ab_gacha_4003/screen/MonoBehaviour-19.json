@@ -1,0 +1,14 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1367298452922512799
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2476625964787445513
+  },
+  "m_Name": "",
+  "finishTrigger": 0,
+  "finishTriggerTime": 10.0
+}
