@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7030528156569193228
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7066705191483146905
+  },
+  "m_Name": "",
+  "movieAssetBundleName": "movie/gacha/ab_gacha_4005_mv2",
+  "drawType": 1,
+  "playTiming": 1,
+  "playEffect": 1,
+  "stopEffect": 1,
+  "loadTiming": 0,
+  "unloadTiming": 1,
+  "isLoop": 1,
+  "finishOffset": 0.0,
+  "viewTexture": {
+    "m_FileID": 0,
+    "m_PathID": -374060529404812691
+  }
+}
