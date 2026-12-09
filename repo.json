@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-gacha-ab-gacha-4000-4099",
+  "kind": "gacha",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-gacha-ab-gacha-4000-4099/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-gacha-ab-gacha-4000-4099/",
+  "status": "planned"
+}
